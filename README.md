@@ -9,7 +9,7 @@
 | Landing wave | 1 |
 | Version | 0.2.0 |
 | Status | Stable |
-| Licence | MIT |
+| Licence | Apache-2.0 |
 
 ## What this repository owns
 
@@ -76,7 +76,7 @@ aop-foundations/
   README.md            # this file
   CHANGELOG.md         # release notes
   CODEOWNERS           # ownership
-  LICENSE              # MIT
+  LICENSE              # Apache-2.0
   docs/                # the founding paper, the hierarchy, the glossary, the non-goals
 ```
 
@@ -86,4 +86,4 @@ The contribution guide, the code of conduct, and the issue and pull-request temp
 
 ## Licence
 
-MIT. See `LICENSE`.
+Apache-2.0. See `LICENSE`.
