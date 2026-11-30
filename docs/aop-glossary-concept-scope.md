@@ -1,4 +1,5 @@
-# AOP Glossary: Agentic Operating Engineering, Agentic Operating Procedure, Agent Skill, Domain Agent Harness, Agent, Agentic Operations Levels (Concept Scope)
+# AOP Glossary
+*Concept: Agentic Operating Engineering, Agentic Operating Procedure, Agent Skill, Domain Agent Harness, Agent, Agentic Operations Levels (Concept Scope)*
 
 _Every defined term in the programme, with a stable identifier. A term is defined here once and used consistently everywhere else._
 
