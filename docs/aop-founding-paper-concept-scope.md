@@ -6,7 +6,7 @@ _What an Agentic Operating Procedure is, where it came from, and why it is a dif
 
 | Field | Value |
 |---|---|
-| Version | 1.1.0 |
+| Version | 1.2.0 |
 | Status | Stable |
 | Scope | Concept Scope |
 | Owner | Emmanuel A. Otchere |
@@ -25,9 +25,9 @@ So if an agentic system is expected to perform operational work, what replaces t
 
 The answer proposed here is the Agentic Operating Procedure.
 
-An AOP represents an evolution in procedural engineering. It moves beyond prescribing a fixed sequence of activities towards defining the intent, constraints, decision authority, capabilities, control mechanisms and evidence requirements within which agentic execution is permitted to operate.
+An AOP represents an evolution in procedural instructions. It moves beyond prescribing a fixed sequence of activities towards defining the intent, constraints, decision authority, capabilities, control mechanisms and evidence requirements within which agentic execution is permitted to operate.
 
-It is not an SOP rewritten for an agentic actor. It is a different approach to specifying, governing and assuring operational execution.
+It is not an SOP rewritten for an agentic AI actor. It is a different approach to specifying, governing and assuring operational execution.
 
 ## 2. What the traditional procedure does well, and where it stops
 
