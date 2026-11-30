@@ -1,18 +1,19 @@
-# Founding Paper: Agentic Operating Procedure
-### Frame of Concept, and aspects: Agentic Operating Engineering, Agent Skill, Domain Agent Harness, Agent, Agentic Operations Levels (Concept Scope)
+# Founding Paper: Agentic Operating Procedure (AOP)
+*From Standard Operating Procure (SOP) to AOP*
+### The aspects: Agentic Operating Engineering, Agent Skill, Domain Agent Harness, Agent, Agentic Operations Levels (Concept Scope)
 
 _What an Agentic Operating Procedure is, where it came from, and why it is a different artefact class from a Standard Operating Procedure._
 
 | Field | Value |
 |---|---|
-| Version | 0.1.0 |
+| Version | 1.1.0 |
 | Status | Stable |
 | Scope | Concept Scope |
 | Owner | Emmanuel A. Otchere |
 
 ## 1. The question this answers
 
-For decades, Standard Operating Procedures have provided the foundation for operational consistency in enterprises. They document established ways of working, prescribe activities, define responsibilities and establish controls so that operations are performed predictably and in accordance with organisational requirements.
+For decades, Standard Operating Procedures (SOPs) have provided the foundation for operational consistency in enterprises. They document established ways of working, prescribe activities, define responsibilities and establish controls so that operations are performed predictably and in accordance with organisational requirements.
 
 They serve that purpose well where the work can be sufficiently understood, decomposed and prescribed in advance. Their underlying assumption is that the execution path can be defined beforehand and that operational actors, whether human or automated, can follow the prescribed instructions to achieve the intended result.
 
