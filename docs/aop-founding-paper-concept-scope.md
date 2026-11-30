@@ -1,4 +1,5 @@
-# AOP Founding Paper: Agentic Operating Engineering, Agentic Operating Procedure, Agent Skill, Domain Agent Harness, Agent, Agentic Operations Levels (Concept Scope)
+# Founding Paper: Agentic Operating Procedure
+### Frame of Concept, and aspects: Agentic Operating Engineering, Agent Skill, Domain Agent Harness, Agent, Agentic Operations Levels (Concept Scope)
 
 _What an Agentic Operating Procedure is, where it came from, and why it is a different artefact class from a Standard Operating Procedure._
 
